@@ -1,0 +1,16 @@
+# Dependencias y compilados
+/node_modules
+/www
+/dist
+/out-tsc
+/coverage
+/documentation
+/.angular
+
+# Editores y sistema
+/.idea
+/.vscode/*
+!/.vscode/extensions.json
+.DS_Store
+Thumbs.db
+*.log

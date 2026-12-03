@@ -1,0 +1,7 @@
+{
+  "name": "prueba-di-ra13",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
